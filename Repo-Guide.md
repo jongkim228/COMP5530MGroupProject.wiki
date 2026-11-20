@@ -48,7 +48,7 @@ Short scripts that show something working (e.g. both arms reaching a box). Good 
 - `conventions.md`: units, frames, timestep, naming. Read before writing code that talks to another task.
 - `decisions.md`: the decision log, one file for the whole group (see below).
 
-Meeting minutes, references and AI-usage logs live in this wiki: see [[Meetings]], [[References]] and [[AI Usage]].
+Meeting minutes, references and AI-usage logs live in this wiki: see [[Meetings]], [[References]] and [[AI Usage Disclosure]].
 
 ## How tasks talk to each other (interfaces)
 

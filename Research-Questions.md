@@ -1,19 +1,20 @@
 # Research Questions
 
-Prof Yao expects (1) a working implementation and (2) a clear evaluation of where our approach succeeds and fails. Each person also works towards a research question.
+Starting ideas only. These are simply suggestions, owners will choose their own question after reading more into it.
 
-**Three kinds of contribution**
-- **Adapt:** make a known method work for our robot and setting
-- **Develop:** a new algorithm (riskiest)
-- **Compare:** test 2–3 known methods on the same tasks and recommend one
+**Kinds of contribution:** Adapt (make a known method work for us) · Develop (new method) · Compare (test 2–3 methods, recommend one)
 
-**Supervisor's example questions:** two-hand coordination without hard-coded motions; recovering from failure when the LLM can't re-plan in real time; safe contact with a moving user; where to mount the arms on the wheelchair.
+| Task | Possible question | Existing work to start from | Kind |
+|---|---|---|---|
+| Base | Where should the wheelchair stop so the arms can reach the object? | Reachability maps for base placement ([Reuleaux](https://arxiv.org/pdf/1710.01328)) | Compare |
+| Arm | How should an arm move safely close to the seated user? | Robot-assisted dressing: safety = avoid collision *or* only safe contact ([Li et al. 2021](https://people.csail.mit.edu/ajshah/publication/li-2021-rss)) | Adapt / Compare |
+| Hand | Which grip control works best on everyday objects? | Assistive grasping tested on household (YCB) objects ([2024](https://arxiv.org/pdf/2404.15001)) | Compare |
+| Bimanual | How should both arms coordinate without hard-coded motions? | Dual-arm survey ([Smith 2012](https://people.kth.se/~dimos/DualSurvey.pdf)); centralised vs decoupled planning ([2024](https://arxiv.org/pdf/2401.08443)) | Compare |
+| LLM planning | How can the robot re-plan after a failure? (joint with Bimanual) | Feedback into the LLM ([Inner Monologue](https://innermonologue.github.io)); failure explanation + correction ([REFLECT](https://roboreflect.github.io/)) | Adapt |
+| Scene planning | How should the scene (rooms, objects, positions) be described so the LLM can plan with it? | Scene graphs for LLM planning ([SayPlan](https://sayplan.github.io)) | Adapt / Compare |
 
-| Task | Owner | Research question (draft) | Kind | How it will be evaluated |
+## Chosen questions (fill in after discussion)
+
+| Task | Owner | Question | Kind | How it will be evaluated |
 |---|---|---|---|---|
-| 1. Base | Krish |  |  |  |
-| 2. Arm | Kito |  |  |  |
-| 3. Hand | Jong-hyun |  |  |  |
-| 4. Bimanual | Kavisha | How should both arms coordinate without hard-coded motions? + failure recovery with task 5 | Compare | Success rate, collisions, minimum arm distance, time; failures by reason |
-| 5. LLM | Samuel |  |  |  |
-| New member |  |  |  |  |
+| | | | | |

@@ -1,5 +1,6 @@
 **[[Home]]**
 
+**People**
 - [[Teams and People]]
 
 <details>
@@ -11,5 +12,14 @@
 
 </details>
 
+**Research**
+- [[Research Questions]]
+- [[Scope Document]]
+- [[References]]
+
+**Records**
+- [[AI Usage]]
+
 **Help**
 - [[Repo Guide]]
+- [[Glossary]]

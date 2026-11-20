@@ -19,6 +19,7 @@
 - [[Task 3 research]]
 - [[Task 4 research]]
 - [[Task 5 research]]
+- [[Feedback looping and replanning research]]
 
 
 </details>

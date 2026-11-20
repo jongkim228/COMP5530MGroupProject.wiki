@@ -16,9 +16,9 @@ A mobile robot with two Franka Panda arms, mounted on a wheelchair, that helps a
 | [[Teams and People]] | Who owns which task and setup role; scrum master rotation |
 | [[Meetings]] | All meeting minutes (group + supervisor), newest first |
 | [[Research Questions]] | Each person's research question, contribution type and evaluation |
-| [[Scope Document]] | Working draft of the scope document |
+| [[Scope]] | Working draft of the scope document |
 | [[References]] | Papers and links, with why each was added |
-| [[AI Usage]] | Log of where AI was used (we must disclose this) |
+| [[AI Usage Disclosure]] | Log of where AI was used (we must disclose this) |
 | [[Repo Guide]] | What each folder in the repo is for and how to use it |
 | [[Glossary]] | Plain-English meanings of robotics terms we use |
 

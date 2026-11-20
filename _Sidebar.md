@@ -14,9 +14,12 @@
 <details>
 <summary><b>Topic/Task specific research</b></summary>
 
-- [[All meetings|Meetings]]
 - [[Task 1 research]]
 - [[Task 2 research]]
+- [[Task 3 research]]
+- [[Task 4 research]]
+- [[Task 5 research]]
+
 
 </details>
 

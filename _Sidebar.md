@@ -14,7 +14,7 @@
 
 **Research**
 - [[Research Questions]]
-- [[Scope Document]]
+- [[Scope]]
 - [[References]]
 
 **Records**

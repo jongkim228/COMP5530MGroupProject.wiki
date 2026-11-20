@@ -10,6 +10,13 @@
 - [[Meeting 2026-11-20]]
 - [[Meeting 2026-10-30]]
 
+<details>
+<summary><b>Topic/Task specific research</b></summary>
+
+- [[All meetings|Meetings]]
+- [[Task 1 research]]
+- [[Task 2 research]]
+
 </details>
 
 **Research**

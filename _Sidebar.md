@@ -18,7 +18,7 @@
 - [[References]]
 
 **Records**
-- [[AI Usage]]
+- [[AI Usage Disclosure]]
 
 **Help**
 - [[Repo Guide]]

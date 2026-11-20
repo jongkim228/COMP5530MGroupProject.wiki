@@ -1,6 +1,5 @@
 **[[Home]]**
 
-**People**
 - [[Teams and People]]
 
 <details>

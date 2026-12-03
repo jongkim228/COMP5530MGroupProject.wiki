@@ -7,6 +7,7 @@
 <summary><b>Meetings</b></summary>
 
 - [[All meetings|Meetings]]
+- [[Meeting 2026-12-3]]
 - [[Meeting 2026-11-20]]
 - [[Meeting 2026-10-30]]
 
